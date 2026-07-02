@@ -181,7 +181,7 @@ Search for all actors of form type "Task" on the "Main Process" layer.
 Pull layer 1a2b3c4d-... to a local YAML, let me edit it, then push it back.
 ```
 
-## MCP Tools
+## MCP tools
 
 The MCP server exposes a **curated, typed tool set (~95 tools)** scoped to the core
 scenarios — forms, actors, accounts, transactions, graph building, applications/smart forms
